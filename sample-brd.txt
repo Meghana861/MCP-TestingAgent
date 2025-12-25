@@ -1,0 +1,49 @@
+# Testing Agent - Test File
+
+This is a sample BRD document for testing the Testing Agent application.
+
+## Business Requirements
+
+1. **User Authentication**
+   - The system shall allow users to login with username and password
+   - The system must validate user credentials against the database
+   - Invalid login attempts should display appropriate error messages
+
+2. **Dashboard Functionality**
+   - Users shall be able to view their dashboard after successful login
+   - The dashboard must display key metrics and statistics
+   - Users should be able to navigate to different sections from the dashboard
+
+3. **Data Management**
+   - The system shall allow users to create, read, update, and delete records
+   - All data operations must be validated before processing
+   - The system should provide confirmation messages for successful operations
+
+4. **Reporting Features**
+   - Users shall be able to generate reports in PDF and CSV formats
+   - Reports must include filtering and sorting capabilities
+   - The system should allow users to schedule automated reports
+
+5. **Security Requirements**
+   - The system must implement role-based access control
+   - All sensitive data shall be encrypted in transit and at rest
+   - The system should maintain audit logs of all user activities
+
+## Non-Functional Requirements
+
+1. **Performance**
+   - Page load times shall not exceed 3 seconds
+   - The system must support at least 100 concurrent users
+   - Database queries should execute within 2 seconds
+
+2. **Usability**
+   - The interface must be responsive and work on mobile devices
+   - The system should provide intuitive navigation
+   - Error messages must be clear and actionable
+
+3. **Reliability**
+   - The system shall have 99.9% uptime
+   - Data backup must be performed daily
+   - The system should gracefully handle errors and exceptions
+
+This document serves as a basic example for testing the BRD analysis functionality of the Testing Agent.

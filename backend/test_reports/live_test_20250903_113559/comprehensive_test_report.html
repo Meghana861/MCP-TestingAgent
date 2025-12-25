@@ -1,0 +1,773 @@
+
+        <!DOCTYPE html>
+        <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Comprehensive Test Report - live_test_20250903_113559</title>
+            <style>
+                body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 20px; background: #f5f7fa; }
+                .container { max-width: 1200px; margin: 0 auto; background: white; border-radius: 10px; box-shadow: 0 0 20px rgba(0,0,0,0.1); }
+                .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 30px; text-align: center; border-radius: 10px 10px 0 0; }
+                .summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; padding: 30px; background: #f8f9fc; }
+                .summary-card { background: white; padding: 20px; border-radius: 8px; text-align: center; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+                .website-section { margin: 30px; padding: 20px; border: 1px solid #e1e8ed; border-radius: 8px; }
+                .website-header { font-size: 1.2em; font-weight: bold; color: #1a365d; margin-bottom: 15px; padding-bottom: 10px; border-bottom: 2px solid #e2e8f0; }
+                .test-results { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+                .test-card { background: #f7fafc; padding: 15px; border-radius: 6px; border-left: 4px solid #4299e1; }
+                .test-title { font-weight: bold; color: #2d3748; margin-bottom: 10px; }
+                .success { border-left-color: #48bb78; }
+                .error { border-left-color: #f56565; }
+                .screenshot { max-width: 100%; height: auto; border-radius: 4px; margin: 10px 0; }
+                .metadata { font-size: 0.9em; color: #718096; margin-top: 10px; }
+                pre { background: #2d3748; color: #e2e8f0; padding: 15px; border-radius: 6px; overflow-x: auto; font-size: 0.9em; }
+            </style>
+        </head>
+        <body>
+            <div class="container">
+                <div class="header">
+                    <h1>Comprehensive Website Testing Report</h1>
+                    <p>Session: live_test_20250903_113559</p>
+                    <p>Generated: 2025-09-03 11:37:48</p>
+                </div>
+                
+                <div class="summary">
+                    <div class="summary-card">
+                        <h3>Total Websites</h3>
+                        <h2>5</h2>
+                    </div>
+                    <div class="summary-card">
+                        <h3>Total Tests</h3>
+                        <h2>30</h2>
+                    </div>
+                    <div class="summary-card">
+                        <h3>Success Rate</h3>
+                        <h2>53.3%</h2>
+                    </div>
+                </div>
+        
+                <div class="website-section">
+                    <div class="website-header">https://example.com</div>
+                    <div class="test-results">
+            
+                    <div class="test-card error">
+                        <div class="test-title">ANALYSIS TEST</div>
+                        <pre>{
+  "error": "Analysis failed with status 404",
+  "status": 404
+}</pre>
+                    </div>
+                
+                    <div class="test-card error">
+                        <div class="test-title">FUNCTIONAL TEST</div>
+                        <pre>{
+  "error": "Functional tests failed with status 404",
+  "status": 404
+}</pre>
+                    </div>
+                
+                    <div class="test-card success">
+                        <div class="test-title">UI TEST</div>
+                        <pre>{
+  "screenshots": [
+    "test_reports\\live_test_20250903_113559\\screenshot_https_example.com.png",
+    "test_reports\\live_test_20250903_113559\\screenshot_https_example.com_desktop.png",
+    "test_reports\\live_test_20250903_113559\\screenshot_https_example.com_tablet.png",
+    "test_reports\\live_test_20250903_113559\\screenshot_https_example.com_mobile.png"
+  ],
+  "ui_elements": [
+    {
+      "tag": "h1",
+      "text": "Example Domain",
+      "visible": true
+    },
+    {
+      "tag": "a",
+      "text": "More information...",
+      "visible": true
+    }
+  ],
+  "responsive_test": {
+    "desktop": {
+      "width": 1920,
+      "height": 1080,
+      "screenshot": "test_reports\\live_test_20250903_113559\\screenshot_https_example.com_desktop.png"
+    },
+    "tablet": {
+      "width": 768,
+      "height": 1024,
+      "screenshot": "test_reports\\live_test_20250903_113559\\screenshot_https_example.com_tablet.png"
+    },
+    "mobile": {
+      "width": 375,
+      "height": 667,
+      "screenshot": "test_reports\\live_test_20250903_113559\\screenshot_https_example.com_mobile.png"
+    }
+  },
+  "accessibility": {}
+}</pre>
+                    </div>
+                
+                    <div class="test-card success">
+                        <div class="test-title">API TEST</div>
+                        <pre>{
+  "response_time": 1050.8,
+  "status_code": 200,
+  "headers": {
+    "Accept-Ranges": "bytes",
+    "Content-Type": "text/html",
+    "Etag": "\"84238dfc8092e5d9c0dac8ef93371a07:1736799080.121134\"",
+    "Last-Modified": "Mon, 13 Jan 2025 20:11:20 GMT",
+    "Vary": "Accept-Encoding",
+    "Content-Encoding": "gzip",
+    "Cache-Control": "max-age=2508",
+    "Date": "Wed, 03 Sep 2025 06:06:10 GMT",
+    "Alt-Svc": "h3=\":443\"; ma=93600,h3-29=\":443\"; ma=93600",
+    "Content-Length": "648",
+    "Connection": "keep-alive"
+  },
+  "content_type": "text/html",
+  "content_length": 1256
+}</pre>
+                    </div>
+                
+                    <div class="test-card success">
+                        <div class="test-title">PERFORMANCE TEST</div>
+                        <pre>{
+  "load_times": [
+    1058.43,
+    1100.64,
+    1043.18,
+    1029.06,
+    1039.49
+  ],
+  "average_load_time": 1054.16,
+  "min_load_time": 1029.06,
+  "max_load_time": 1100.64
+}</pre>
+                    </div>
+                
+                    <div class="test-card success">
+                        <div class="test-title">SECURITY TEST</div>
+                        <pre>{
+  "https": true,
+  "security_headers": {
+    "strict-transport-security": "Missing",
+    "content-security-policy": "Missing",
+    "x-frame-options": "Missing",
+    "x-content-type-options": "Missing",
+    "x-xss-protection": "Missing"
+  },
+  "vulnerabilities": []
+}</pre>
+                    </div>
+                
+                    </div>
+                </div>
+            
+                <div class="website-section">
+                    <div class="website-header">https://httpbin.org/html</div>
+                    <div class="test-results">
+            
+                    <div class="test-card error">
+                        <div class="test-title">ANALYSIS TEST</div>
+                        <pre>{
+  "error": "Analysis failed with status 404",
+  "status": 404
+}</pre>
+                    </div>
+                
+                    <div class="test-card error">
+                        <div class="test-title">FUNCTIONAL TEST</div>
+                        <pre>{
+  "error": "Functional tests failed with status 404",
+  "status": 404
+}</pre>
+                    </div>
+                
+                    <div class="test-card success">
+                        <div class="test-title">UI TEST</div>
+                        <pre>{
+  "screenshots": [
+    "test_reports\\live_test_20250903_113559\\screenshot_https_httpbin.org_html.png",
+    "test_reports\\live_test_20250903_113559\\screenshot_https_httpbin.org_html_desktop.png",
+    "test_reports\\live_test_20250903_113559\\screenshot_https_httpbin.org_html_tablet.png",
+    "test_reports\\live_test_20250903_113559\\screenshot_https_httpbin.org_html_mobile.png"
+  ],
+  "ui_elements": [
+    {
+      "tag": "h1",
+      "text": "Herman Melville - Moby-Dick",
+      "visible": true
+    }
+  ],
+  "responsive_test": {
+    "desktop": {
+      "width": 1920,
+      "height": 1080,
+      "screenshot": "test_reports\\live_test_20250903_113559\\screenshot_https_httpbin.org_html_desktop.png"
+    },
+    "tablet": {
+      "width": 768,
+      "height": 1024,
+      "screenshot": "test_reports\\live_test_20250903_113559\\screenshot_https_httpbin.org_html_tablet.png"
+    },
+    "mobile": {
+      "width": 375,
+      "height": 667,
+      "screenshot": "test_reports\\live_test_20250903_113559\\screenshot_https_httpbin.org_html_mobile.png"
+    }
+  },
+  "accessibility": {}
+}</pre>
+                    </div>
+                
+                    <div class="test-card success">
+                        <div class="test-title">API TEST</div>
+                        <pre>{
+  "response_time": 1543.71,
+  "status_code": 200,
+  "headers": {
+    "Date": "Wed, 03 Sep 2025 06:06:34 GMT",
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "3741",
+    "Connection": "keep-alive",
+    "Server": "gunicorn/19.9.0",
+    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Allow-Credentials": "true"
+  },
+  "content_type": "text/html; charset=utf-8",
+  "content_length": 3741
+}</pre>
+                    </div>
+                
+                    <div class="test-card success">
+                        <div class="test-title">PERFORMANCE TEST</div>
+                        <pre>{
+  "load_times": [
+    1166.01,
+    1095.28,
+    2194.5,
+    1678.11,
+    1060.94
+  ],
+  "average_load_time": 1438.97,
+  "min_load_time": 1060.94,
+  "max_load_time": 2194.5
+}</pre>
+                    </div>
+                
+                    <div class="test-card success">
+                        <div class="test-title">SECURITY TEST</div>
+                        <pre>{
+  "https": true,
+  "security_headers": {
+    "strict-transport-security": "Missing",
+    "content-security-policy": "Missing",
+    "x-frame-options": "Missing",
+    "x-content-type-options": "Missing",
+    "x-xss-protection": "Missing"
+  },
+  "vulnerabilities": []
+}</pre>
+                    </div>
+                
+                    </div>
+                </div>
+            
+                <div class="website-section">
+                    <div class="website-header">https://jsonplaceholder.typicode.com</div>
+                    <div class="test-results">
+            
+                    <div class="test-card error">
+                        <div class="test-title">ANALYSIS TEST</div>
+                        <pre>{
+  "error": "Analysis failed with status 404",
+  "status": 404
+}</pre>
+                    </div>
+                
+                    <div class="test-card error">
+                        <div class="test-title">FUNCTIONAL TEST</div>
+                        <pre>{
+  "error": "Functional tests failed with status 404",
+  "status": 404
+}</pre>
+                    </div>
+                
+                    <div class="test-card success">
+                        <div class="test-title">UI TEST</div>
+                        <pre>{
+  "screenshots": [
+    "test_reports\\live_test_20250903_113559\\screenshot_https_jsonplaceholder.typicode.com.png",
+    "test_reports\\live_test_20250903_113559\\screenshot_https_jsonplaceholder.typicode.com_desktop.png",
+    "test_reports\\live_test_20250903_113559\\screenshot_https_jsonplaceholder.typicode.com_tablet.png",
+    "test_reports\\live_test_20250903_113559\\screenshot_https_jsonplaceholder.typicode.com_mobile.png"
+  ],
+  "ui_elements": [
+    {
+      "tag": "a",
+      "text": "Check my new project \ud83d\udca7 MistCSS write React components with 50% less code",
+      "visible": true
+    },
+    {
+      "tag": "h1",
+      "text": "JSONPlaceholder",
+      "visible": true
+    },
+    {
+      "tag": "a",
+      "text": "JSONPlaceholder",
+      "visible": true
+    },
+    {
+      "tag": "a",
+      "text": "Guide",
+      "visible": true
+    },
+    {
+      "tag": "a",
+      "text": "Sponsor this project",
+      "visible": true
+    },
+    {
+      "tag": "a",
+      "text": "Blog",
+      "visible": true
+    },
+    {
+      "tag": "a",
+      "text": "My JSON Server",
+      "visible": true
+    },
+    {
+      "tag": "h1",
+      "text": "Free fake and reliable API for testing and prototyping.",
+      "visible": true
+    },
+    {
+      "tag": "a",
+      "text": "JSON Server",
+      "visible": true
+    },
+    {
+      "tag": "a",
+      "text": "LowDB",
+      "visible": true
+    },
+    {
+      "tag": "h2",
+      "text": "Sponsors",
+      "visible": true
+    },
+    {
+      "tag": "a",
+      "text": "Sponsors",
+      "visible": true
+    },
+    {
+      "tag": "a",
+      "text": "",
+      "visible": true
+    },
+    {
+      "tag": "a",
+      "text": "",
+      "visible": true
+    },
+    {
+      "tag": "a",
+      "text": "Your company logo here",
+      "visible": true
+    },
+    {
+      "tag": "h2",
+      "text": "Try it",
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "text": "Run script",
+      "visible": true
+    },
+    {
+      "tag": "h2",
+      "text": "When to use",
+      "visible": true
+    },
+    {
+      "tag": "h2",
+      "text": "Resources",
+      "visible": true
+    },
+    {
+      "tag": "a",
+      "text": "/posts",
+      "visible": true
+    }
+  ],
+  "responsive_test": {
+    "desktop": {
+      "width": 1920,
+      "height": 1080,
+      "screenshot": "test_reports\\live_test_20250903_113559\\screenshot_https_jsonplaceholder.typicode.com_desktop.png"
+    },
+    "tablet": {
+      "width": 768,
+      "height": 1024,
+      "screenshot": "test_reports\\live_test_20250903_113559\\screenshot_https_jsonplaceholder.typicode.com_tablet.png"
+    },
+    "mobile": {
+      "width": 375,
+      "height": 667,
+      "screenshot": "test_reports\\live_test_20250903_113559\\screenshot_https_jsonplaceholder.typicode.com_mobile.png"
+    }
+  },
+  "accessibility": {}
+}</pre>
+                    </div>
+                
+                    <div class="test-card success">
+                        <div class="test-title">API TEST</div>
+                        <pre>{
+  "response_time": 981.15,
+  "status_code": 200,
+  "headers": {
+    "Date": "Wed, 03 Sep 2025 06:07:03 GMT",
+    "Content-Type": "text/html; charset=UTF-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "Content-Encoding": "gzip",
+    "Access-Control-Allow-Credentials": "true",
+    "Cache-Control": "public, max-age=43200",
+    "Last-Modified": "Tue, 02 Sep 2025 18:52:07 GMT",
+    "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
+    "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=hOns6C9%2BQpsF7q6vQ9DI2pd9n3CEo5NyOl55xXLsXGI%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1756854617\"}],\"max_age\":3600}",
+    "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=hOns6C9%2BQpsF7q6vQ9DI2pd9n3CEo5NyOl55xXLsXGI%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1756854617\"",
+    "Vary": "Origin, Accept-Encoding",
+    "Via": "2.0 heroku-router",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "999",
+    "x-ratelimit-reset": "1756854674",
+    "Age": "25005",
+    "cf-cache-status": "HIT",
+    "Server": "cloudflare",
+    "CF-RAY": "9793108d589dba97-MXP",
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "server-timing": "cfL4;desc=\"?proto=TCP&rtt=179017&min_rtt=178910&rtt_var=67306&sent=4&recv=6&lost=0&retrans=0&sent_bytes=2840&recv_bytes=759&delivery_rate=16243&cwnd=32&unsent_bytes=0&cid=44b7b75210e4123d&ts=211&x=0\""
+  },
+  "content_type": "text/html; charset=UTF-8",
+  "content_length": 7972
+}</pre>
+                    </div>
+                
+                    <div class="test-card success">
+                        <div class="test-title">PERFORMANCE TEST</div>
+                        <pre>{
+  "load_times": [
+    537.8,
+    599.22,
+    602.91,
+    891.22,
+    543.9
+  ],
+  "average_load_time": 635.01,
+  "min_load_time": 537.8,
+  "max_load_time": 891.22
+}</pre>
+                    </div>
+                
+                    <div class="test-card success">
+                        <div class="test-title">SECURITY TEST</div>
+                        <pre>{
+  "https": true,
+  "security_headers": {
+    "strict-transport-security": "Missing",
+    "content-security-policy": "Missing",
+    "x-frame-options": "Missing",
+    "x-content-type-options": "Missing",
+    "x-xss-protection": "Missing"
+  },
+  "vulnerabilities": []
+}</pre>
+                    </div>
+                
+                    </div>
+                </div>
+            
+                <div class="website-section">
+                    <div class="website-header">https://reqres.in</div>
+                    <div class="test-results">
+            
+                    <div class="test-card error">
+                        <div class="test-title">ANALYSIS TEST</div>
+                        <pre>{
+  "error": "Analysis failed with status 404",
+  "status": 404
+}</pre>
+                    </div>
+                
+                    <div class="test-card error">
+                        <div class="test-title">FUNCTIONAL TEST</div>
+                        <pre>{
+  "error": "Functional tests failed with status 404",
+  "status": 404
+}</pre>
+                    </div>
+                
+                    <div class="test-card success">
+                        <div class="test-title">UI TEST</div>
+                        <pre>{
+  "screenshots": [
+    "test_reports\\live_test_20250903_113559\\screenshot_https_reqres.in.png",
+    "test_reports\\live_test_20250903_113559\\screenshot_https_reqres.in_desktop.png",
+    "test_reports\\live_test_20250903_113559\\screenshot_https_reqres.in_tablet.png",
+    "test_reports\\live_test_20250903_113559\\screenshot_https_reqres.in_mobile.png"
+  ],
+  "ui_elements": [
+    {
+      "tag": "h1",
+      "text": "",
+      "visible": true
+    },
+    {
+      "tag": "a",
+      "text": "",
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "text": "",
+      "visible": true
+    },
+    {
+      "tag": "h2",
+      "text": "Build your front-end against a real API",
+      "visible": true
+    },
+    {
+      "tag": "a",
+      "text": "",
+      "visible": false
+    },
+    {
+      "tag": "a",
+      "text": "",
+      "visible": false
+    },
+    {
+      "tag": "a",
+      "text": "",
+      "visible": false
+    },
+    {
+      "tag": "a",
+      "text": "",
+      "visible": false
+    },
+    {
+      "tag": "a",
+      "text": "Home",
+      "visible": true
+    },
+    {
+      "tag": "h2",
+      "text": "TIRED OF BUILDING BACKENDS FROM SCRATCH?",
+      "visible": true
+    },
+    {
+      "tag": "h1",
+      "text": "Deploy a complete backend in 30 seconds",
+      "visible": true
+    },
+    {
+      "tag": "a",
+      "text": "\ud83d\ude80 Start Building Your API",
+      "visible": true
+    },
+    {
+      "tag": "a",
+      "text": "\u26a1 Upgrade for Persistent Backend",
+      "visible": true
+    },
+    {
+      "tag": "h2",
+      "text": "AI-Powered Image Analysis",
+      "visible": true
+    },
+    {
+      "tag": "h3",
+      "text": "Instant API Generation",
+      "visible": true
+    },
+    {
+      "tag": "h3",
+      "text": "Smart Caching",
+      "visible": true
+    },
+    {
+      "tag": "h3",
+      "text": "Design to Code",
+      "visible": true
+    },
+    {
+      "tag": "a",
+      "text": "\ud83c\udfaf Try Image to API Now",
+      "visible": true
+    },
+    {
+      "tag": "h2",
+      "text": "Three Ways to Build with ReqRes",
+      "visible": true
+    },
+    {
+      "tag": "h3",
+      "text": "Persistent Backend APIs",
+      "visible": true
+    }
+  ],
+  "responsive_test": {
+    "desktop": {
+      "width": 1920,
+      "height": 1080,
+      "screenshot": "test_reports\\live_test_20250903_113559\\screenshot_https_reqres.in_desktop.png"
+    },
+    "tablet": {
+      "width": 768,
+      "height": 1024,
+      "screenshot": "test_reports\\live_test_20250903_113559\\screenshot_https_reqres.in_tablet.png"
+    },
+    "mobile": {
+      "width": 375,
+      "height": 667,
+      "screenshot": "test_reports\\live_test_20250903_113559\\screenshot_https_reqres.in_mobile.png"
+    }
+  },
+  "accessibility": {}
+}</pre>
+                    </div>
+                
+                    <div class="test-card success">
+                        <div class="test-title">API TEST</div>
+                        <pre>{
+  "response_time": 614.16,
+  "status_code": 200,
+  "headers": {
+    "Date": "Wed, 03 Sep 2025 06:07:29 GMT",
+    "Content-Type": "text/html; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "Access-Control-Allow-Credentials": "true",
+    "Access-Control-Allow-Headers": "Origin, X-Requested-With, Content-Type, Accept, Authorization, x-api-key",
+    "Access-Control-Allow-Methods": "GET, POST, PUT, DELETE, OPTIONS",
+    "Access-Control-Allow-Origin": "http://localhost:5173",
+    "Nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Report-To": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=it6tTSVt3q0ev5yZOtUYKSvuPuXVNpQsyQwzvfV0bwc%3D\\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\\u0026ts=1756879649\"}],\"max_age\":3600}",
+    "Reporting-Endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=it6tTSVt3q0ev5yZOtUYKSvuPuXVNpQsyQwzvfV0bwc%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1756879649\"",
+    "Server": "cloudflare",
+    "Vary": "Origin",
+    "Via": "1.1 heroku-router",
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "DENY",
+    "X-Request-Id": "966f1bd3-4f82-bb00-74a5-e17e1267ebb1",
+    "X-Xss-Protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Content-Encoding": "gzip",
+    "CF-RAY": "9793112e3f381882-MAA"
+  },
+  "content_type": "text/html; charset=utf-8",
+  "content_length": 130918
+}</pre>
+                    </div>
+                
+                    <div class="test-card success">
+                        <div class="test-title">PERFORMANCE TEST</div>
+                        <pre>{
+  "load_times": [
+    901.32,
+    999.21,
+    894.97,
+    730.79,
+    743.76
+  ],
+  "average_load_time": 854.01,
+  "min_load_time": 730.79,
+  "max_load_time": 999.21
+}</pre>
+                    </div>
+                
+                    <div class="test-card success">
+                        <div class="test-title">SECURITY TEST</div>
+                        <pre>{
+  "https": true,
+  "security_headers": {
+    "strict-transport-security": "Missing",
+    "content-security-policy": "Missing",
+    "x-frame-options": "DENY",
+    "x-content-type-options": "nosniff",
+    "x-xss-protection": "1; mode=block"
+  },
+  "vulnerabilities": []
+}</pre>
+                    </div>
+                
+                    </div>
+                </div>
+            
+                <div class="website-section">
+                    <div class="website-header">https://httpstat.us/200</div>
+                    <div class="test-results">
+            
+                    <div class="test-card error">
+                        <div class="test-title">ANALYSIS TEST</div>
+                        <pre>{
+  "error": "Analysis failed with status 404",
+  "status": 404
+}</pre>
+                    </div>
+                
+                    <div class="test-card error">
+                        <div class="test-title">FUNCTIONAL TEST</div>
+                        <pre>{
+  "error": "Functional tests failed with status 404",
+  "status": 404
+}</pre>
+                    </div>
+                
+                    <div class="test-card error">
+                        <div class="test-title">UI TEST</div>
+                        <pre>{
+  "error": "UI tests exception: Message: unknown error: net::ERR_CONNECTION_RESET\n  (Session info: chrome=139.0.7258.155)\nStacktrace:\n\tGetHandleVerifier [0x0x7ff6c9723d85+79397]\n\tGetHandleVerifier [0x0x7ff6c9723de0+79488]\n\t(No symbol) [0x0x7ff6c94cc0fa]\n\t(No symbol) [0x0x7ff6c94c8ea0]\n\t(No symbol) [0x0x7ff6c94b9cb9]\n\t(No symbol) [0x0x7ff6c94bba71]\n\t(No symbol) [0x0x7ff6c94b9fd6]\n\t(No symbol) [0x0x7ff6c94b9a36]\n\t(No symbol) [0x0x7ff6c94b96fa]\n\t(No symbol) [0x0x7ff6c94b72cb]\n\t(No symbol) [0x0x7ff6c94b7b4c]\n\t(No symbol) [0x0x7ff6c94d00aa]\n\t(No symbol) [0x0x7ff6c95740ee]\n\t(No symbol) [0x0x7ff6c954b19a]\n\t(No symbol) [0x0x7ff6c9573344]\n\t(No symbol) [0x0x7ff6c954af73]\n\t(No symbol) [0x0x7ff6c95141b1]\n\t(No symbol) [0x0x7ff6c9514f43]\n\tGetHandleVerifier [0x0x7ff6c99ee1ed+3005069]\n\tGetHandleVerifier [0x0x7ff6c99e831d+2980797]\n\tGetHandleVerifier [0x0x7ff6c9a07e0d+3110573]\n\tGetHandleVerifier [0x0x7ff6c973d6de+184190]\n\tGetHandleVerifier [0x0x7ff6c974516f+215567]\n\tGetHandleVerifier [0x0x7ff6c972c974+115220]\n\tGetHandleVerifier [0x0x7ff6c972cb29+115657]\n\tGetHandleVerifier [0x0x7ff6c9713268+11016]\n\tBaseThreadInitThunk [0x0x7ffcd6fce8d7+23]\n\tRtlUserThreadStart [0x0x7ffcd7f9c34c+44]\n"
+}</pre>
+                    </div>
+                
+                    <div class="test-card error">
+                        <div class="test-title">API TEST</div>
+                        <pre>{
+  "error": "API tests exception: Cannot connect to host httpstat.us:443 ssl:default [The specified network name is no longer available]"
+}</pre>
+                    </div>
+                
+                    <div class="test-card error">
+                        <div class="test-title">PERFORMANCE TEST</div>
+                        <pre>{
+  "error": "Performance tests exception: Cannot connect to host httpstat.us:443 ssl:default [The specified network name is no longer available]"
+}</pre>
+                    </div>
+                
+                    <div class="test-card error">
+                        <div class="test-title">SECURITY TEST</div>
+                        <pre>{
+  "error": "Security tests exception: Cannot connect to host httpstat.us:443 ssl:default [The specified network name is no longer available]"
+}</pre>
+                    </div>
+                
+                    </div>
+                </div>
+            
+            </div>
+        </body>
+        </html>
+        

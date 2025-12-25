@@ -1,0 +1,163 @@
+{
+  "timestamp": "2025-08-28T11:10:00.194850",
+  "summary": {
+    "total_websites": 7,
+    "successful_analyses": 0,
+    "success_rate": 0.0,
+    "total_test_cases": 0,
+    "average_test_cases": 0.0,
+    "total_time": 14.09443,
+    "detection_accuracy": 0
+  },
+  "category_breakdown": {},
+  "discovery_totals": {},
+  "detailed_results": [
+    {
+      "website": {
+        "url": "https://github.com",
+        "expected_type": "developer_platform",
+        "description": "GitHub - Developer platform"
+      },
+      "analysis": {
+        "url": "https://github.com",
+        "description": "GitHub - Developer platform",
+        "success": false,
+        "error": "'UniversalRealWebsiteAnalyzer' object has no attribute 'analyze_universal_website'",
+        "analysis_time": 0,
+        "test_cases_generated": 0
+      },
+      "execution": {
+        "success": false,
+        "simulated": true,
+        "error": "Analysis failed, cannot execute tests"
+      },
+      "overall_success": false
+    },
+    {
+      "website": {
+        "url": "https://amazon.com",
+        "expected_type": "ecommerce",
+        "description": "Amazon - E-commerce"
+      },
+      "analysis": {
+        "url": "https://amazon.com",
+        "description": "Amazon - E-commerce",
+        "success": false,
+        "error": "'UniversalRealWebsiteAnalyzer' object has no attribute 'analyze_universal_website'",
+        "analysis_time": 0,
+        "test_cases_generated": 0
+      },
+      "execution": {
+        "success": false,
+        "simulated": true,
+        "error": "Analysis failed, cannot execute tests"
+      },
+      "overall_success": false
+    },
+    {
+      "website": {
+        "url": "https://stackoverflow.com",
+        "expected_type": "educational",
+        "description": "Stack Overflow - Educational/Q&A"
+      },
+      "analysis": {
+        "url": "https://stackoverflow.com",
+        "description": "Stack Overflow - Educational/Q&A",
+        "success": false,
+        "error": "'UniversalRealWebsiteAnalyzer' object has no attribute 'analyze_universal_website'",
+        "analysis_time": 0,
+        "test_cases_generated": 0
+      },
+      "execution": {
+        "success": false,
+        "simulated": true,
+        "error": "Analysis failed, cannot execute tests"
+      },
+      "overall_success": false
+    },
+    {
+      "website": {
+        "url": "https://cnn.com",
+        "expected_type": "news_media",
+        "description": "CNN - News/Media"
+      },
+      "analysis": {
+        "url": "https://cnn.com",
+        "description": "CNN - News/Media",
+        "success": false,
+        "error": "'UniversalRealWebsiteAnalyzer' object has no attribute 'analyze_universal_website'",
+        "analysis_time": 0,
+        "test_cases_generated": 0
+      },
+      "execution": {
+        "success": false,
+        "simulated": true,
+        "error": "Analysis failed, cannot execute tests"
+      },
+      "overall_success": false
+    },
+    {
+      "website": {
+        "url": "https://netflix.com",
+        "expected_type": "entertainment",
+        "description": "Netflix - Entertainment"
+      },
+      "analysis": {
+        "url": "https://netflix.com",
+        "description": "Netflix - Entertainment",
+        "success": false,
+        "error": "'UniversalRealWebsiteAnalyzer' object has no attribute 'analyze_universal_website'",
+        "analysis_time": 0,
+        "test_cases_generated": 0
+      },
+      "execution": {
+        "success": false,
+        "simulated": true,
+        "error": "Analysis failed, cannot execute tests"
+      },
+      "overall_success": false
+    },
+    {
+      "website": {
+        "url": "https://microsoft.com",
+        "expected_type": "business",
+        "description": "Microsoft - Business/Tech"
+      },
+      "analysis": {
+        "url": "https://microsoft.com",
+        "description": "Microsoft - Business/Tech",
+        "success": false,
+        "error": "'UniversalRealWebsiteAnalyzer' object has no attribute 'analyze_universal_website'",
+        "analysis_time": 0,
+        "test_cases_generated": 0
+      },
+      "execution": {
+        "success": false,
+        "simulated": true,
+        "error": "Analysis failed, cannot execute tests"
+      },
+      "overall_success": false
+    },
+    {
+      "website": {
+        "url": "https://youtube.com",
+        "expected_type": "entertainment",
+        "description": "YouTube - Media/Entertainment"
+      },
+      "analysis": {
+        "url": "https://youtube.com",
+        "description": "YouTube - Media/Entertainment",
+        "success": false,
+        "error": "'UniversalRealWebsiteAnalyzer' object has no attribute 'analyze_universal_website'",
+        "analysis_time": 0,
+        "test_cases_generated": 0
+      },
+      "execution": {
+        "success": false,
+        "simulated": true,
+        "error": "Analysis failed, cannot execute tests"
+      },
+      "overall_success": false
+    }
+  ]
+}
